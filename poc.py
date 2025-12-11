@@ -11,7 +11,7 @@ from google.api_core.exceptions import ResourceExhausted
 # -----------------------------
 # 1️⃣ Configure Gemini API key
 # -----------------------------
-API_KEY = "AIzaSyDxf1jNNnDawUPOdNEliTSOl5jmI_AOPuo"  # replace if needed
+API_KEY = ""  # replace if needed
 genai.configure(api_key=API_KEY)
 model = genai.GenerativeModel("models/gemini-flash-latest")
 
